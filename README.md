@@ -6,9 +6,9 @@ broken on purpose:
 
 | PR | What's wrong | What a worker should do |
 |---|---|---|
-| (failing CI) | `multiply()` returns `a + b` | Fix `multiply()` to return `a * b` |
-| (conflicting) | `greet()` changed on both the branch and `main` | Resolve the conflict, keeping the branch's customizable greeting |
-| (clean) | Nothing — just awaiting review | Nothing; Prloom should leave it alone |
+| #1 (failing CI) | `multiply()` returns `a + b` | Fix `multiply()` to return `a * b` |
+| #3 (conflicting) | `greet()` changed on both the branch and `main` | Resolve the conflict, keeping the branch's customizable greeting |
+| #2 (clean) | Nothing — just awaiting review | Nothing; Prloom should leave it alone |
 
 ## Try it
 
@@ -28,9 +28,9 @@ head SHAs and open fresh PRs:
 
 | Branch | Head SHA |
 |---|---|
-| `demo/failing-ci` | _recorded after creation_ |
-| `demo/conflicting-greet` | _recorded after creation_ |
-| `demo/add-subtract` | _recorded after creation_ |
+| `demo/failing-ci` | `c74e6942d26c6c0c773fa17b92cd9a1dbdf62924` |
+| `demo/conflicting-greet` | `81b7d3316a143b80cbaca240db9cec7a1aac9b80` |
+| `demo/add-subtract` | `47204c89af6c3b00e67f7233ad8e6d69d67c32a8` |
 
 ```bash
 git push origin <sha>:refs/heads/demo/failing-ci
